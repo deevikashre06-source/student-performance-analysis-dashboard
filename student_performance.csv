@@ -1,0 +1,201 @@
+Student_ID,Study_Hours,Attendance,Previous_Marks,Final_Marks,Performance
+S001,6.8,51,82,65.9,Average
+S002,7.6,93,82,84.1,Good
+S003,9.0,55,72,67.1,Average
+S004,3.0,82,73,61.7,Average
+S005,1.2,62,80,49.3,Needs Improvement
+S006,3.0,87,52,45.5,Needs Improvement
+S007,8.3,50,83,74.3,Average
+S008,4.1,59,48,36.4,Needs Improvement
+S009,9.6,71,41,62.8,Average
+S010,8.6,88,51,68.2,Average
+S011,8.3,96,64,55.2,Needs Improvement
+S012,4.4,85,53,51.9,Needs Improvement
+S013,8.5,89,91,90.4,Good
+S014,7.3,52,77,58.9,Needs Improvement
+S015,3.1,68,40,51.4,Needs Improvement
+S016,4.4,79,75,53.4,Needs Improvement
+S017,8.5,60,58,55.9,Needs Improvement
+S018,7.3,93,76,83.9,Good
+S019,1.6,90,45,41.6,Needs Improvement
+S020,5.2,67,94,70.9,Average
+S021,6.8,85,49,54.9,Needs Improvement
+S022,8.0,64,87,62.8,Average
+S023,1.3,70,60,47.2,Needs Improvement
+S024,9.5,95,55,77.0,Average
+S025,2.9,81,60,62.0,Average
+S026,2.3,58,50,36.1,Needs Improvement
+S027,7.7,84,51,63.1,Average
+S028,6.3,73,49,48.6,Needs Improvement
+S029,10.0,58,67,57.9,Needs Improvement
+S030,8.7,59,75,70.7,Average
+S031,2.4,93,62,51.5,Needs Improvement
+S032,6.4,79,68,62.4,Average
+S033,3.3,85,90,79.9,Average
+S034,2.0,84,83,59.6,Needs Improvement
+S035,3.4,91,56,62.2,Average
+S036,5.1,96,91,82.5,Good
+S037,7.5,82,83,83.3,Good
+S038,8.8,69,88,92.8,Good
+S039,6.8,88,47,67.0,Average
+S040,5.9,99,94,91.5,Good
+S041,5.8,50,73,59.2,Needs Improvement
+S042,9.4,69,50,64.5,Average
+S043,1.5,86,95,78.0,Average
+S044,8.3,98,69,81.7,Good
+S045,7.9,58,77,60.2,Average
+S046,3.4,88,62,59.8,Needs Improvement
+S047,9.7,84,83,82.0,Good
+S048,3.8,92,76,62.0,Average
+S049,4.4,83,63,63.7,Average
+S050,4.0,87,70,66.7,Average
+S051,3.1,64,35,48.4,Needs Improvement
+S052,3.1,52,90,65.5,Average
+S053,4.0,82,50,51.6,Needs Improvement
+S054,5.9,96,94,89.0,Good
+S055,8.9,86,65,73.3,Average
+S056,4.7,56,41,52.1,Needs Improvement
+S057,6.9,72,62,51.3,Needs Improvement
+S058,1.5,91,76,68.1,Average
+S059,1.9,75,81,52.5,Needs Improvement
+S060,3.2,62,69,66.3,Average
+S061,5.0,77,46,51.5,Needs Improvement
+S062,9.3,78,86,86.7,Good
+S063,8.8,85,41,87.0,Good
+S064,8.5,55,94,85.6,Good
+S065,7.8,65,45,49.3,Needs Improvement
+S066,8.8,53,45,59.9,Needs Improvement
+S067,4.4,74,51,63.4,Average
+S068,3.6,94,81,63.5,Average
+S069,10.0,85,77,80.1,Good
+S070,3.7,53,72,50.9,Needs Improvement
+S071,7.6,53,82,68.3,Average
+S072,5.3,83,45,56.3,Needs Improvement
+S073,1.5,82,40,43.8,Needs Improvement
+S074,1.6,65,60,45.1,Needs Improvement
+S075,2.1,86,50,47.5,Needs Improvement
+S076,1.7,92,72,58.7,Needs Improvement
+S077,6.1,70,94,74.3,Average
+S078,3.8,66,60,63.4,Average
+S079,2.2,91,54,37.0,Needs Improvement
+S080,9.4,50,64,69.1,Average
+S081,6.6,86,41,60.8,Average
+S082,3.4,72,91,69.6,Average
+S083,1.6,65,58,44.7,Needs Improvement
+S084,5.9,69,74,72.6,Average
+S085,9.9,91,68,91.0,Good
+S086,3.7,92,41,51.3,Needs Improvement
+S087,9.5,58,51,63.7,Average
+S088,6.0,67,53,57.8,Needs Improvement
+S089,6.4,95,56,67.8,Average
+S090,3.4,81,51,61.2,Average
+S091,9.1,53,40,45.3,Needs Improvement
+S092,1.4,71,84,49.2,Needs Improvement
+S093,2.2,66,45,41.8,Needs Improvement
+S094,4.8,50,42,34.5,Needs Improvement
+S095,1.7,94,92,70.3,Average
+S096,4.3,85,44,53.3,Needs Improvement
+S097,4.9,52,54,38.8,Needs Improvement
+S098,9.7,52,92,90.9,Good
+S099,4.2,93,50,53.0,Needs Improvement
+S100,6.0,76,74,61.6,Average
+S101,7.7,65,90,82.6,Good
+S102,2.6,76,36,52.4,Needs Improvement
+S103,2.6,71,85,73.9,Average
+S104,8.8,65,52,56.3,Needs Improvement
+S105,2.4,94,41,46.5,Needs Improvement
+S106,5.2,62,87,69.0,Average
+S107,9.3,72,54,71.6,Average
+S108,3.0,92,47,38.8,Needs Improvement
+S109,4.6,67,90,79.7,Average
+S110,4.2,82,60,63.1,Average
+S111,7.1,84,56,67.2,Average
+S112,9.7,61,72,70.6,Average
+S113,9.7,66,37,63.2,Average
+S114,7.6,70,62,69.1,Average
+S115,6.5,82,42,48.8,Needs Improvement
+S116,3.3,95,62,66.0,Average
+S117,1.0,84,78,56.4,Needs Improvement
+S118,7.0,73,62,52.3,Needs Improvement
+S119,1.6,92,93,65.9,Average
+S120,8.6,96,92,92.2,Good
+S121,3.7,69,77,55.2,Needs Improvement
+S122,3.7,58,47,48.8,Needs Improvement
+S123,4.8,74,78,65.5,Average
+S124,6.1,75,70,61.2,Average
+S125,8.5,69,53,65.4,Average
+S126,6.5,70,64,74.5,Average
+S127,5.0,93,48,44.9,Needs Improvement
+S128,9.6,97,45,67.6,Average
+S129,6.9,68,67,59.4,Needs Improvement
+S130,1.8,98,50,43.2,Needs Improvement
+S131,7.1,64,86,72.9,Average
+S132,3.2,80,74,62.8,Average
+S133,8.6,54,64,55.3,Needs Improvement
+S134,2.7,94,59,61.9,Average
+S135,5.4,65,44,49.1,Needs Improvement
+S136,7.8,99,91,84.6,Good
+S137,2.0,77,49,54.2,Needs Improvement
+S138,5.7,53,70,74.7,Average
+S139,3.2,57,64,56.3,Needs Improvement
+S140,5.8,85,73,74.4,Average
+S141,3.9,98,92,63.6,Average
+S142,9.0,77,88,85.9,Good
+S143,9.2,78,92,91.4,Good
+S144,5.1,98,50,71.5,Average
+S145,8.6,67,84,77.4,Average
+S146,3.2,78,39,37.1,Needs Improvement
+S147,7.4,65,52,50.5,Needs Improvement
+S148,1.7,59,49,53.7,Needs Improvement
+S149,4.4,59,80,63.4,Average
+S150,4.0,79,61,64.3,Average
+S151,1.6,76,59,57.2,Needs Improvement
+S152,7.3,98,71,69.5,Average
+S153,4.4,50,95,59.3,Needs Improvement
+S154,8.7,76,69,81.2,Good
+S155,7.7,84,86,75.0,Average
+S156,3.0,77,66,53.5,Needs Improvement
+S157,1.3,71,77,52.6,Needs Improvement
+S158,2.5,79,93,61.4,Average
+S159,2.1,89,69,65.5,Average
+S160,6.1,51,40,47.2,Needs Improvement
+S161,6.8,58,90,69.8,Average
+S162,4.4,63,64,56.1,Needs Improvement
+S163,3.9,98,91,66.7,Average
+S164,8.5,66,88,85.4,Good
+S165,1.7,51,82,24.6,Needs Improvement
+S166,4.1,91,39,43.2,Needs Improvement
+S167,8.0,91,37,59.9,Needs Improvement
+S168,2.8,51,74,35.9,Needs Improvement
+S169,2.4,58,65,45.4,Needs Improvement
+S170,3.0,94,51,46.1,Needs Improvement
+S171,7.9,60,73,58.5,Needs Improvement
+S172,2.0,60,54,37.0,Needs Improvement
+S173,2.0,51,94,56.1,Needs Improvement
+S174,9.6,75,95,95.2,Good
+S175,7.4,54,72,60.8,Average
+S176,1.9,99,54,44.6,Needs Improvement
+S177,8.7,88,86,97.0,Good
+S178,8.0,72,69,82.9,Good
+S179,4.9,73,39,41.7,Needs Improvement
+S180,8.6,81,41,60.0,Average
+S181,4.9,73,75,70.3,Average
+S182,2.4,61,81,52.8,Needs Improvement
+S183,5.7,91,52,48.7,Needs Improvement
+S184,8.0,79,62,57.2,Needs Improvement
+S185,8.4,87,52,63.8,Average
+S186,9.4,67,91,85.9,Good
+S187,5.1,98,64,56.6,Needs Improvement
+S188,4.0,81,89,65.9,Average
+S189,3.9,81,48,48.3,Needs Improvement
+S190,3.5,88,79,70.6,Average
+S191,8.9,85,35,54.7,Needs Improvement
+S192,3.2,76,66,56.2,Needs Improvement
+S193,6.0,65,79,55.9,Needs Improvement
+S194,5.0,51,40,44.9,Needs Improvement
+S195,3.6,75,79,63.7,Average
+S196,4.3,85,68,72.9,Average
+S197,4.1,97,70,60.7,Average
+S198,3.4,66,49,56.6,Needs Improvement
+S199,2.1,62,55,51.8,Needs Improvement
+S200,7.9,61,47,62.1,Average
